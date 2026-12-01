@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PharmaTabs – Tablet Manager</title>
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<header class="top">
+  <div class="brand"><img src="assets/favicon.svg" alt=""><span>PharmaTabs</span></div>
+  <div class="tabs" id="tabs"></div>
+  <div class="acts"><button id="admin" class="btn sm">🔒 Admin</button><button id="menu" class="btn sm ghost" title="Backup / Restore">⋯</button></div>
+</header>
+<main>
+  <aside>
+    <div class="sh"><input id="q" placeholder="Search tablets…"><button id="addT" class="btn" title="Add tablet">＋</button></div>
+    <ul id="list"></ul>
+    <button id="send" class="btn wide">📤 Send medicines</button>
+  </aside>
+  <section id="view"></section>
+</main>
+<div id="modal" class="modal" hidden></div>
+<script src="js/app.js"></script>
+</body></html>
